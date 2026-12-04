@@ -1,2 +1,3 @@
 # desktopowe_slop
-archivum
+
+Archiwum z przedmiotu **Aplikacje Desktopwe**
